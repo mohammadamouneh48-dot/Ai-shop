@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إضافة تطبيق جديد</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2 style="text-align:center;">➕ إضافة تطبيق جديد</h2>
+
+  <form id="addAppForm" class="add-form">
+    <label for="appName">اسم التطبيق:</label>
+    <input type="text" id="appName" required>
+
+    <label for="companyName">اسم الشركة المطورة:</label>
+    <input type="text" id="companyName" required>
+
+    <label for="appURL">الموقع الإلكتروني (URL):</label>
+    <input type="url" id="appURL" placeholder="https://example.com" required>
+
+    <label>هل التطبيق مجاني؟</label>
+    <div class="radio-group">
+      <label><input type="radio" name="isFree" value="نعم" required> نعم</label>
+      <label><input type="radio" name="isFree" value="لا"> لا</label>
+    </div>
+
+    <label for="field">مجال الاستخدام:</label>
+    <select id="field" required>
+      <option value="">-- اختر المجال --</option>
+      <option value="Robotics">Robotics</option>
+      <option value="Education">Education</option>
+      <option value="E-Commerce">E-Commerce</option>
+      <option value="Art">Art</option>
+      <option value="Productivity">Productivity</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="description">شرح مختصر عن التطبيق:</label>
+    <textarea id="description" rows="4" placeholder="أدخل وصفاً موجزاً..." required></textarea>
+
+    <button type="submit" class="btn">إرسال</button>
+    <button type="reset" class="btn">تفريغ</button>
+  </form>
+
+  <div id="output" class="output-box" style="display:none;">
+    <h3>✅ تم إدخال البيانات بنجاح:</h3>
+    <p id="result"></p>
+  </div>
+
+  <script src="myfunction.js"></script>
+</body>
+</html>
